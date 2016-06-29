@@ -14,10 +14,11 @@ _export PATH=$PATH:$NODEJS_HOME/bin_
 
 ## 실습
 ### Hello World  
-1.hello.js 파일 생성.  
+1. hello.js 파일 생성.  
 `console.log('Hello server side javascript');`  
-2.`$ㅜnode hello.js`
+2. `$ㅜnode hello.js`
 3. `ctrl + c` 키 입력으로 서버 종료
+
 ### Hello World (server side)
 1. webserver.js 생성
   ```
