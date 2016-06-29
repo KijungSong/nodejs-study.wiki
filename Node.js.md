@@ -11,3 +11,31 @@ _export NODEJS_HOME=/Users/username/Library/node-v4.4.6-darwin-x64_
 _export PATH=$PATH:$NODEJS_HOME/bin_  
  `$source ~/.bash_profile`  
 3. `$ node --version` 설치확인
+
+## 실습
+### Hello World  
+1.hello.js 파일 생성.  
+`console.log('Hello server side javascript');`  
+2.`$ㅜnode hello.js`
+3. `ctrl + c` 키 입력으로 서버 종료
+### Hello World (server side)
+1.webserver.js 생성
+```
+const http = require('http');
+
+const hostname = '127.0.0.1';
+const port = 3000;
+
+const server = http.createServer((req, res) => {
+  res.statusCode = 200;
+  res.setHeader('Content-Type', 'text/plain');
+  res.end('Hello World\n');
+});
+
+server.listen(port, hostname, () => {
+  console.log(`Server running at http://${hostname}:${port}/`);
+});
+```
+2.`$ㅜnode webserver.js` 서버 실행
+3.[http://127.0.0.1:3000/](http://127.0.0.1:3000/) 접속.
+4. 서버 종료시에는 `ctrl + c` 키 입력
