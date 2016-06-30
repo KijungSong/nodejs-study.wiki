@@ -17,7 +17,7 @@ _export PATH=$PATH:$NODEJS_HOME/bin_
 1. hello.js 파일 생성.  
 `console.log('Hello server side javascript');`  
 2. `$node hello.js`
-3. `ctrl + c` 키 입력으로 서버 종료
+3. 터미널에서 `ctrl + c` 키 입력으로 서버 종료
 
 ### Hello World (server side)
 1. webserver.js 생성
@@ -39,4 +39,4 @@ server.listen(port, hostname, () => {
 ```
 2. `$ㅜnode webserver.js` 서버 실행  
 3. [http://127.0.0.1:3000/](http://127.0.0.1:3000/) 접속.  
-4. 서버 종료시에는 `ctrl + c` 키 입력
+4. 서버 종료시에는 터미널에서 `ctrl + c` 키 입력
