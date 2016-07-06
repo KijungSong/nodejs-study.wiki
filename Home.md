@@ -21,7 +21,7 @@ _export PATH=$PATH:$NODEJS_HOME/bin_
 
 ### Hello World (server side)
 1. webserver.js 생성
-  ```
+  ```javascript
 const http = require('http');
 
 const hostname = '127.0.0.1';
