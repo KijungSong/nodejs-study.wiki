@@ -26,5 +26,5 @@ app.get('/', function(req, res){             // get 라우팅을 설정하고 �
     res.send("hello express!!");               // 두번째 인자 콜백 메서드를 호출하여 결과값을 보내준다.
 })
   ```
-2. `$ㅜnode webserver.js` 서버 실행.  
+2. `$node webserver.js` 서버 실행.  
 3. tip: [Express 라우팅이란](http://expressjs.com/ko/guide/routing.html)
