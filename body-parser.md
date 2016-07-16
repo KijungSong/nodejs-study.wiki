@@ -18,3 +18,4 @@ app.use(bodyParser.urlencoded( {extended: false} ));
   ```
 
 2. 적용된 파일: [helloPostMethod.js](https://github.com/KijungSong/nodejs-study/blob/master/helloPostMethod.js#L4-L9) 참고.
+  * [Post 방식](https://github.com/KijungSong/nodejs-study/wiki/%EC%84%9C%EB%B2%84%EB%A1%9C%EC%9D%98-%EC%A0%95%EB%B3%B4-%EC%A0%84%EB%8B%AC#post-%EB%B0%A9%EC%8B%9D) 참고.
