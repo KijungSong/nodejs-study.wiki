@@ -7,7 +7,7 @@
 ### osx (윈도우도 다를거 없음)
 현재 프로젝트가 [[npm]]프로젝트로 초기화 되어 있어야한다.  
 `$ npm init`  
-Express를 설치 한다. `--save`옵션을 통해 package.jong에 종속성을 추가.  
+Express를 설치 한다. `--save`옵션을 통해 package.json에 종속성을 추가.  
 `$ npm install jade --save`  
 자세한 내용은 [Jade 공식사이트 설치 방법](http://jade-lang.com/api/) 참고.
 
