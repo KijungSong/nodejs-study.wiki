@@ -8,4 +8,5 @@ node.js 프로그램을 실행시켜주는 프로그램.
 `$ npm install supervisor -g`  
 
 ## 사용법
- `$ supervisor test.js`
+`$ supervisor 파일명`  
+ex)`$ supervisor test.js`
